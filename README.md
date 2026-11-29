@@ -2,7 +2,7 @@
 
 현장 설비와 상위 시스템을 잇는 프로그램을 만듭니다. PLC·검사 장비·센서에서 올라온 데이터를 상위 시스템(MES/ERP)까지 흘려보내고, 그 위에서 사람이 쓰는 운영 화면을 붙이는 일을 6년째 하고 있습니다.
 
-## 대표 프로젝트 — 헤드램프 · ADAS 검사 시스템
+## 대표 프로젝트 — [KI-HLADAS](https://github.com/rr8602/KI-HLADAS) : 헤드램프 · ADAS 검사 시스템
 
 자동차 부품 검사 라인에서 **헤드램프와 ADAS 정렬·보정을 검사**하는 WinForms 데스크톱 프로그램입니다. (C# / .NET Framework 4.7.2, WinForms, OpenCvSharp, HslCommunication)
 
@@ -44,7 +44,7 @@
 | [modbus](https://github.com/rr8602/modbus) | Modbus 통신 테스트 (C#) — NModbus4 기반 시리얼 RTU 리더와 TCP 클라이언트·서버 예제 |
 | [OnvifCapture1](https://github.com/rr8602/OnvifCapture1) | ONVIF IP 카메라 연동·RTSP 영상 수신·캡처 (C#) — Onvif.Core로 카메라 연결, LibVLC/OpenCV로 스트림 처리 |
 
-> 설비·검사 프로그램은 현장 자산이라 비공개로 관리하고 있습니다. 위 저장소는 그중 산업용 통신 계층을 떼어내 정리한 예제입니다.
+> 현장에 납품한 다른 검사·MES 프로그램은 고객사 자료와 함께 비공개로 관리하고 있습니다. 위 저장소는 그중 산업용 통신 계층을 떼어내 정리한 예제입니다.
 
 ## 연락
 
